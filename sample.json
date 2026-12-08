@@ -1,0 +1,27 @@
+{
+  "stages": [
+    {
+      "id": "primary",
+      "name": "Primary",
+      "grades": [
+        {
+          "id": "one",
+          "name": "Grade one",
+          "subjects": [
+            {
+              "id": "math",
+              "name": "Math",
+              "lessons": [
+                {
+                  "id": "shapes",
+                  "title": "Shapes",
+                  "body": "A triangle has three sides."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
